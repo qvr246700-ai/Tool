@@ -1,0 +1,156 @@
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\PCSDK.exe.config
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\PCSDK.exe
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\PCSDK.pdb
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\ABB.Robotics.Controllers.PC.dll
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.dll
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.Desktop.dll
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\ABB.Robotics.Controllers.PC.xml
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.Form1.resources
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.Properties.Resources.resources
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.GenerateResource.Cache
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.exe
+C:\Users\CNBOXIA1\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.pdb
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\PCSDK.exe.config
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.exe
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.pdb
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\PCSDK.exe
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\PCSDK.pdb
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.dll
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.Desktop.dll
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\bin\Debug\ABB.Robotics.Controllers.PC.xml
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.csprojResolveAssemblyReference.cache
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.Form1.resources
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.Properties.Resources.resources
+O:\Documents\Visual Studio 2013\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.GenerateResource.Cache
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\bin\Debug\PCSDK.exe.config
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.exe
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.pdb
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\bin\Debug\PCSDK.exe
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\bin\Debug\PCSDK.pdb
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.dll
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.Desktop.dll
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\bin\Debug\ABB.Robotics.Controllers.PC.xml
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.csprojResolveAssemblyReference.cache
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.Form1.resources
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.Properties.Resources.resources
+C:\Users\iuhoa\Documents\Visual Studio 2015\Projects\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.GenerateResource.Cache
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\bin\Debug\PCSDK.exe.config
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\bin\Debug\PCSDK.exe
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\bin\Debug\PCSDK.pdb
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\obj\Debug\PCSDK.csprojAssemblyReference.cache
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\obj\Debug\PCSDK.Form1.resources
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\obj\Debug\PCSDK.Properties.Resources.resources
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.GenerateResource.cache
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.CopyComplete
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\obj\Debug\PCSDK.exe
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\obj\Debug\PCSDK.pdb
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.CoreCompileInputs.cache
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\bin\Debug\ABB.Robotics.Controllers.PC.dll
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.dll
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.Desktop.dll
+C:\Users\CNHUXIA\source\repos\PCSDK\PCSDK\bin\Debug\ABB.Robotics.Controllers.PC.xml
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\bin\Debug\PCSDK.exe.config
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\bin\Debug\PCSDK.exe
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\bin\Debug\PCSDK.pdb
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.dll
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.Desktop.dll
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\bin\Debug\ABB.Robotics.Controllers.PC.xml
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.AssemblyReference.cache
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\obj\Debug\PCSDK.Form1.resources
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\obj\Debug\PCSDK.Properties.Resources.resources
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.GenerateResource.cache
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.CoreCompileInputs.cache
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.CopyComplete
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\obj\Debug\PCSDK.exe
+D:\Sources\VisualStudio2019\PCSDK\PCSDK\obj\Debug\PCSDK.pdb
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\bin\Debug\PCSDK.exe.config
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\bin\Debug\PCSDK.exe
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\bin\Debug\PCSDK.pdb
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.dll
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.Desktop.dll
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\bin\Debug\ABB.Robotics.Controllers.PC.xml
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.AssemblyReference.cache
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.SuggestedBindingRedirects.cache
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\obj\Debug\PCSDK.Form1.resources
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\obj\Debug\PCSDK.Properties.Resources.resources
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.GenerateResource.cache
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.CoreCompileInputs.cache
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.CopyComplete
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\obj\Debug\PCSDK.exe
+D:\54223\wechat\WeChat Files\popkar5555\FileStorage\MsgAttach\e8f66660193401707766dcff0c583402\File\2022-06\PCSDK\PCSDK\obj\Debug\PCSDK.pdb
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\bin\Debug\PCSDK.exe.config
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\bin\Debug\PCSDK.exe
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\bin\Debug\PCSDK.pdb
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.dll
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\bin\Debug\RobotStudio.Services.RobApi.Desktop.dll
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\bin\Debug\ABB.Robotics.Controllers.PC.xml
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.AssemblyReference.cache
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.SuggestedBindingRedirects.cache
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\obj\Debug\PCSDK.Form1.resources
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\obj\Debug\PCSDK.Properties.Resources.resources
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.GenerateResource.cache
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.CoreCompileInputs.cache
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\obj\Debug\PCSDK.csproj.CopyComplete
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\obj\Debug\PCSDK.exe
+D:\work\dev\2022\11.打磨机器人\PCSDK\PCSDK\obj\Debug\PCSDK.pdb
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\bin\Debug\PCSDK.exe.config
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\bin\Debug\PCSDK.exe
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\bin\Debug\PCSDK.pdb
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\bin\Debug\RobotStudio.Services.RobApi.dll
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\bin\Debug\RobotStudio.Services.RobApi.Desktop.dll
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\bin\Debug\ABB.Robotics.Controllers.PC.xml
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\obj\Debug\PCSDK.Form1.resources
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\obj\Debug\PCSDK.Properties.Resources.resources
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.GenerateResource.Cache
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\bin\Debug\RobotKE.exe.config
+D:\work\dev\2022\11.打磨机器人\RobotKE\RobotKE\bin\x86\Debug\RobotKE.exe.config
+D:\work\dev\2022\11.打磨机器人\RobotKE\RobotKE\bin\x86\Debug\RobotKE.exe
+D:\work\dev\2022\11.打磨机器人\RobotKE\RobotKE\bin\x86\Debug\RobotKE.pdb
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\obj\Debug\RobotKE.exe
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\obj\Debug\RobotKE.pdb
+D:\RobotKE\RobotKE\bin\x86\Debug\RobotKE.exe.config
+D:\RobotKE\RobotKE\bin\x86\Debug\RobotKE.exe
+D:\RobotKE\RobotKE\bin\x86\Debug\RobotKE.pdb
+D:\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.AssemblyReference.cache
+D:\RobotKE\PCSDK\obj\Debug\PCSDK.Form1.resources
+D:\RobotKE\PCSDK\obj\Debug\PCSDK.Properties.Resources.resources
+D:\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.GenerateResource.cache
+D:\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.CoreCompileInputs.cache
+D:\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.CopyComplete
+D:\RobotKE\PCSDK\obj\Debug\RobotKE.exe
+D:\RobotKE\PCSDK\obj\Debug\RobotKE.pdb
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.AssemblyReference.cache
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.CoreCompileInputs.cache
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\obj\Debug\PCSDK.Frm_ChooseWorkobj.resources
+D:\RobotKE\PCSDK\obj\Debug\PCSDK.Frm_ChooseWorkobj.resources
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\obj\Debug\PCSDK.Frm_WorkObj.resources
+D:\RobotKE\PCSDK\obj\Debug\PCSDK.Frm_WorkObj.resources
+D:\work\dev\2022\11.打磨机器人\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.Up2Date
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\RobotKE\bin\x86\Debug\RobotKE.exe.config
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\RobotKE\bin\x86\Debug\RobotKE.exe
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\RobotKE\bin\x86\Debug\RobotKE.pdb
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\PCSDK\obj\Debug\RobotKE.exe.config
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\PCSDK\obj\Debug\PCSDK.Form1.resources
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\PCSDK\obj\Debug\PCSDK.Frm_ChooseWorkobj.resources
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\PCSDK\obj\Debug\PCSDK.Frm_WorkObj.resources
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\PCSDK\obj\Debug\PCSDK.Properties.Resources.resources
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.Up2Date
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\PCSDK\obj\Debug\RobotKE.exe
+C:\Users\Administrator\Desktop\ABB机器人资料总结（总）\ABB机器人资料总结（总）\打包\RobotKE\PCSDK\obj\Debug\RobotKE.pdb
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\PCSDK\obj\Debug\RobotKE.exe.config
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\PCSDK\obj\Debug\PCSDK.Form1.resources
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\PCSDK\obj\Debug\PCSDK.Frm_ChooseWorkobj.resources
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\PCSDK\obj\Debug\PCSDK.Frm_WorkObj.resources
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\PCSDK\obj\Debug\PCSDK.Properties.Resources.resources
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\PCSDK\obj\Debug\RobotKE.exe
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\PCSDK\obj\Debug\RobotKE.pdb
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\RobotKE\bin\x86\Debug\RobotKE.exe.config
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\RobotKE\bin\x86\Debug\RobotKE.exe
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\RobotKE\bin\x86\Debug\RobotKE.pdb
+C:\Users\Administrator\Desktop\ABB\ABB0812\RobotKE\PCSDK\obj\Debug\PCSDK.csproj.Up2Date

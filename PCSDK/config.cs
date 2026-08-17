@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace PCSDK
+{
+    public class config
+    {
+        public static string DatabaseFile = "";
+        public static string DataSource
+        {
+            get
+            {
+                return string.Format("data source={0}", DatabaseFile);
+            }
+        }
+    }
+}
